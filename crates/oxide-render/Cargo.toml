@@ -14,7 +14,7 @@ glam = "0.30"
 gltf = "1.4"
 image = { version = "0.25", default-features = false, features = ["png"] }
 log = "0.4"
-pollster = "0.4"
+pollster = "1.0"
 serde = { workspace = true }
 serde_json = { workspace = true }
 thiserror = { workspace = true }
