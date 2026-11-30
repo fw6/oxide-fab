@@ -5,7 +5,7 @@
 # so it comes from the PGDG repository - which is also where this base image's
 # PostgreSQL already comes from (postgresql-18 18.7-1.pgdg12+2), so adding the
 # repository does not install a second server. PGDG currently ships 2.60.1.
-FROM postgres:18-bookworm
+FROM postgres:19-bookworm
 
 RUN set -eux; \
     apt-get update; \
